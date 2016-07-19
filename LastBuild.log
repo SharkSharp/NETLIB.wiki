@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder and Tools" version="2015.10.10.0" projectFile="E:\GitProjects\NETLIB\Documentation.shfbproj" started="19/07/2016 10:02:45">
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2015.10.10.0" projectFile="E:\GitProjects\NETLIB\Documentation.shfbproj" started="19/07/2016 10:15:08">
 <buildStep step="Initializing">
 Finding tools...
 The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
@@ -30,7 +30,7 @@ Copying XML comments files
 </buildStep>
 <buildStep step="GenerateSharedContent">
 Generating shared content files (en-US, English (United States))...
-    Last step completed in 00:00:00,0020
+    Last step completed in 00:00:00,0030
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
@@ -39,7 +39,7 @@ Generating API filter for MRefBuilder...
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
 [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateRefInfo.proj]
-Build started 19/07/2016 10:02:46.
+Build started 19/07/2016 10:15:09.
 Project &quot;E:\GitProjects\NETLIB\NETLIB.wiki\Working\GenerateRefInfo.proj&quot; on node 1 (default targets).
 Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
 PrepareForBuild:
@@ -59,13 +59,13 @@ Done Building Project &quot;E:\GitProjects\NETLIB\NETLIB.wiki\Working\GenerateRe
 
 Build succeeded.
 
-Time Elapsed 00:00:01.59
-    Last step completed in 00:00:01,9331
+Time Elapsed 00:00:01.74
+    Last step completed in 00:00:02,0901
 </buildStep>
 <buildStep step="TransformReflectionInfo">
 Transforming reflection output...
 [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - TransformManifest.proj]
-Build started 19/07/2016 10:02:48.
+Build started 19/07/2016 10:15:11.
 Project &quot;E:\GitProjects\NETLIB\NETLIB.wiki\Working\TransformManifest.proj&quot; on node 1 (default targets).
 Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
 TransformManifest:
@@ -87,11 +87,11 @@ Done Building Project &quot;E:\GitProjects\NETLIB\NETLIB.wiki\Working\TransformM
 Build succeeded.
 
 Time Elapsed 00:00:01.07
-    Last step completed in 00:00:01,3881
+    Last step completed in 00:00:01,3861
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
-    Last step completed in 00:00:00,0180
+    Last step completed in 00:00:00,0200
 </buildStep>
 <buildStep step="CopyAdditionalContent">
 Copying additional content files...
@@ -105,7 +105,7 @@ Merging conceptual and additional tables of contents...
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file...
 [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateIntermediateTOC.proj]
-Build started 19/07/2016 10:02:49.
+Build started 19/07/2016 10:15:13.
 Project &quot;E:\GitProjects\NETLIB\NETLIB.wiki\Working\GenerateIntermediateTOC.proj&quot; on node 1 (default targets).
 Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
 GenerateIntermediateTOC:
@@ -117,14 +117,14 @@ Done Building Project &quot;E:\GitProjects\NETLIB\NETLIB.wiki\Working\GenerateIn
 
 Build succeeded.
 
-Time Elapsed 00:00:00.64
+Time Elapsed 00:00:00.65
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:00,9581
+    Last step completed in 00:00:00,9681
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
     sandcastle.config
-    Last step completed in 00:00:00,1300
+    Last step completed in 00:00:00,1400
 </buildStep>
 <buildStep step="MergeCustomConfigs">
 Merging custom build component configurations
@@ -134,7 +134,7 @@ E:\GitProjects\NETLIB\NETLIB.wiki\Working\sandcastle.config
 <buildStep step="BuildReferenceTopics">
 Building reference help topics...
 [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - BuildReferenceTopics.proj]
-Build started 19/07/2016 10:02:50.
+Build started 19/07/2016 10:15:14.
 Project &quot;E:\GitProjects\NETLIB\NETLIB.wiki\Working\BuildReferenceTopics.proj&quot; on node 1 (default targets).
 Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
 BuildReferenceTopics:
@@ -233,8 +233,8 @@ Done Building Project &quot;E:\GitProjects\NETLIB\NETLIB.wiki\Working\BuildRefer
 
 Build succeeded.
 
-Time Elapsed 00:00:08.58
-    Last step completed in 00:00:08,9445
+Time Elapsed 00:00:09.15
+    Last step completed in 00:00:09,5235
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
@@ -283,7 +283,7 @@ C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyle
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; E:\GitProjects\NETLIB\NETLIB.wiki\Working\Output\Markdown\media\static.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; E:\GitProjects\NETLIB\NETLIB.wiki\Working\Output\Markdown\media\xna.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; E:\GitProjects\NETLIB\NETLIB.wiki\Working\Output\Markdown\_Footer.md
-    Last step completed in 00:00:00,0440
+    Last step completed in 00:00:00,0840
 </buildStep>
 <buildStep step="GenerateHelpFormatTableOfContents">
 Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
@@ -300,15 +300,15 @@ Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown
   Finished generating 216 topics
   Copying content to output folder...
   Finished copying 259 files
-    Last step completed in 00:00:01,7681
+    Last step completed in 00:00:01,7711
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
-    Last step completed in 00:00:00,0780
+    Last step completed in 00:00:00,0600
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 19/07/2016 10:03:01.  Total time: 00:00:15,7399
+Build completed successfully at 19/07/2016 10:15:25.  Total time: 00:00:16,6120
 
 </buildStep>
 </shfbBuild>
